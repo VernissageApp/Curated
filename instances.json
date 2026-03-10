@@ -7,7 +7,7 @@
     "description": "Official Vernissage server, run by the platform's creator. It's a focused space for photographers of all kinds (amateurs to professionals) who want a clean, creative place to share their work and connect with others in the fediverse."
 },{
     "name": "vernissage.pnpde.social",
-    "url": "https://vernissage.pnpde.social/register",
+    "url": "https://vernissage.pnpde.social",
     "img": "https://joinvernissage.org/images/servers/rhngk84u.png",
     "category": "General",
     "language": "DE",
